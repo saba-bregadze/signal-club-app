@@ -1,0 +1,16 @@
+{
+  "appId": "com.signalclub.app",
+  "appName": "Signal Club",
+  "webDir": "www",
+  "backgroundColor": "#0d1423",
+  "server": {
+    "url": "https://signalclub.pages.dev",
+    "cleartext": false,
+    "allowNavigation": ["signalclub.pages.dev", "accounts.google.com"],
+    "errorPath": "index.html"
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#0d1423" },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0d1423" }
+  }
+}
