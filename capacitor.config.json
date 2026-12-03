@@ -4,13 +4,23 @@
   "webDir": "www",
   "backgroundColor": "#0d1423",
   "server": {
-    "url": "https://signalclub.pages.dev",
+    "url": "https://signalclub.online",
     "cleartext": false,
-    "allowNavigation": ["signalclub.pages.dev", "accounts.google.com"],
+    "allowNavigation": [
+      "signalclub.online",
+      "signalclub.pages.dev",
+      "accounts.google.com"
+    ],
     "errorPath": "index.html"
   },
   "plugins": {
-    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#0d1423" },
-    "StatusBar": { "style": "DARK", "backgroundColor": "#0d1423" }
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#0d1423"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0d1423"
+    }
   }
 }
