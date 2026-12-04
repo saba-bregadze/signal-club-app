@@ -5,7 +5,7 @@ inside a native Android / iOS app. Your site, accounts, Cloudflare Worker and D1
 stay exactly as they are, so logins, saved progress and updates work with no changes.
 Every time you deploy the site, the app updates automatically.
 
-The Android wrapper uses native Google Credential Manager rather than Google's blocked WebView sign-in. The matching website update must be deployed to `signalclub.online` from the `morse-code-site` folder in the fix bundle before using the new APK.
+The Android wrapper uses native Google Credential Manager rather than Google's blocked WebView sign-in. The app returns Google's verified ID token directly to the website and skips a second access-token authorization step.
 
 ## Easiest: get an APK with no setup (GitHub)
 1. Create a GitHub repo and upload everything in this folder.

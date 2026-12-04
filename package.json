@@ -4,6 +4,7 @@
   "private": true,
   "description": "Signal Club mobile app (Capacitor wrapper)",
   "scripts": {
+    "postinstall": "node scripts/patch-google-sign-in.mjs",
     "add:android": "cap add android",
     "add:ios": "cap add ios",
     "assets": "capacitor-assets generate --iconBackgroundColor #0d1423 --splashBackgroundColor #0d1423",
