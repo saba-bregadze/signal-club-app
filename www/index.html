@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-<title>Signal Club</title>
+<title>Signal Club connection</title>
 <style>
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0d1423;color:#e8f1f8;font-family:system-ui,sans-serif;text-align:center;padding:24px}
 img{width:72px;height:72px;border-radius:16px}
@@ -9,7 +9,13 @@ button{background:#8ed8eb;color:#0d1423;border:0;border-radius:12px;padding:12px
 p{opacity:.75}
 </style></head><body><div>
 <img src="favicon.png" alt=""/>
-<h2>You're offline</h2>
-<p>Signal Club needs a connection to load.<br/>Check your internet and try again.</p>
-<button onclick="location.href='https://signalclub.pages.dev'">Retry</button>
+<h2>Signal Club couldn't connect</h2>
+<p>The app couldn't reach signalclub.online.<br/>Check your connection, then try again.</p>
+<button onclick="location.replace('https://signalclub.online')">Try again</button>
+<small id="connectionStatus" aria-live="polite"></small>
+<script>
+  if (navigator.onLine) document.getElementById('connectionStatus').textContent = 'If the site still does not open, check that signalclub.online is available.';
+  window.addEventListener('online', () => location.replace('https://signalclub.online'));
+  if (window.Capacitor?.nativePromise) window.Capacitor.nativePromise('SplashScreen', 'hide', {}).catch(() => {});
+</script>
 </div></body></html>

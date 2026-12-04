@@ -9,14 +9,15 @@
     "cleartext": false,
     "allowNavigation": [
       "signalclub.online",
-      "signalclub.pages.dev",
+      "www.signalclub.online",
       "accounts.google.com"
     ],
     "errorPath": "index.html"
   },
   "plugins": {
     "SplashScreen": {
-      "launchShowDuration": 800,
+      "launchAutoHide": true,
+      "launchShowDuration": 2500,
       "backgroundColor": "#0d1423"
     },
     "StatusBar": {

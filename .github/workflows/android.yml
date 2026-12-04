@@ -17,6 +17,8 @@ jobs:
       - run: npx capacitor-assets generate --android --iconBackgroundColor "#0d1423" --splashBackgroundColor "#0d1423"
       - run: npx cap sync android
       - run: cd android && ./gradlew assembleDebug
+      - name: Print APK signing certificate SHA-1
+        run: keytool -printcert -jarfile android/app/build/outputs/apk/debug/app-debug.apk
       - uses: actions/upload-artifact@v4
         with:
           name: signal-club-debug-apk
